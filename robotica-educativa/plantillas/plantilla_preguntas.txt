@@ -1,0 +1,23 @@
+1. Escribir aquí la primera pregunta
+A) Opción A
+B) Opción B
+C) Opción C
+D) Opción D
+E) Opción E
+ANSWER: A
+
+2. Escribir aquí la segunda pregunta
+A) Opción A
+B) Opción B
+C) Opción C
+D) Opción D
+E) Opción E
+ANSWER: B
+
+3. Escribir aquí la tercera pregunta
+A) Opción A
+B) Opción B
+C) Opción C
+D) Opción D
+E) Opción E
+ANSWER: C
